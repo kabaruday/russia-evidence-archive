@@ -11,7 +11,7 @@ indicate if changes were made.
 Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
 Human-readable summary: https://creativecommons.org/licenses/by/4.0/
 
-Attribution example: "Russia Evidence Archive (EXELSO / The Ransom Atlas),
+Attribution example: "Russia Evidence Archive (The Ransom Atlas),
 CC BY 4.0, row CLM-EP01-02."
 
 Note: third-party sources listed in `data/bibliography.csv` remain under their

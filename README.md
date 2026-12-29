@@ -1,6 +1,6 @@
 # Russia Evidence Archive
 
-**The source layer behind The Ransom Atlas / EXELSO Sejarah Rusia.**
+**The source layer behind The Ransom Atlas Russian history series.**
 
 This repository publishes the *evidence layer* of a 36-episode Russian history
 documentary series: structured chronology, a claim register with evidence
@@ -62,7 +62,7 @@ decides every merge.
 
 ## Ringkasan (Bahasa Indonesia)
 
-Repositori ini membuka **lapisan bukti** serial Sejarah Rusia EXELSO: kronologi
+Repositori ini membuka **lapisan bukti** serial Sejarah Rusia The Ransom Atlas: kronologi
 terstruktur, register klaim berkelas bukti, bibliografi terdedup dengan status
 verifikasi yang jujur, glosarium, dan log koreksi publik. Narasi (novela,
 naskah VO, Companion Atlas) tetap produk berbayar; yang gratis di sini adalah

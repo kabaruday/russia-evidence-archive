@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this archive, please cite it as below."
-title: "Russia Evidence Archive — the source layer behind The Ransom Atlas / EXELSO Sejarah Rusia"
+title: "Russia Evidence Archive — the source layer behind The Ransom Atlas Russian history series"
 authors:
-  - name: "EXELSO / The Ransom Atlas"
+  - name: "The Ransom Atlas"
 license: CC-BY-4.0
 version: 0.1.0-mvp
 date-released: 2026-12-29
