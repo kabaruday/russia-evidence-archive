@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this archive, please cite it as below."
+title: "Russia Evidence Archive — the source layer behind The Ransom Atlas / EXELSO Sejarah Rusia"
+authors:
+  - name: "EXELSO / The Ransom Atlas"
+license: CC-BY-4.0
+version: 0.1.0-mvp
+date-released: 2026-12-29
+abstract: "Structured evidence layer (chronology, claim register, deduplicated bibliography with verification status, glossary, corrections log) for a Russian history documentary series, EP01-EP10."
