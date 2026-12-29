@@ -1,0 +1,11 @@
+episode_id,series,phase,title_id,title_en,period_start,period_end,status,archive_status,video_url_id,video_url_en,product_url,archive_page,claims_count,sources_count,last_reviewed
+EP01,sejarah-rusia,I,Sebelum Rusia Bernama Rusia,Before Russia Was Called Russia,750,1240,produced,ready-unpublished,,,,episodes/ep01.md,12,15,2026-12-29
+EP02,sejarah-rusia,I,"Dari Abu Kyiv, Muncullah Moskwa","From Kyiv's Ashes, Moscow Rose",1147,1497,written,ready-unpublished,,,,episodes/ep02.md,10,21,2026-12-29
+EP03,sejarah-rusia,I,Ivan yang Mengerikan: Ketika Moskwa Menjadi Tsardom,Ivan the Terrible: When Moscow Became a Tsardom,1533,1584,written,ready-unpublished,,,,episodes/ep03.md,10,22,2026-12-29
+EP04,sejarah-rusia,I,Time of Troubles: Ketika Rusia Nyaris Kehilangan Takhtanya,Time of Troubles: When Russia Nearly Lost Its Throne,1598,1613,written,ready-unpublished,,,,episodes/ep04.md,3,22,2026-12-29
+EP05,sejarah-rusia,I,Romanov: Membangun Negara dari Puing-puing,The Romanovs: Building a State from the Ruins,1613,1689,written,ready-unpublished,,,,episodes/ep05.md,6,25,2026-12-29
+EP06,sejarah-rusia,I,Peter Agung: Memaksa Rusia Menjadi Kekaisaran,Peter the Great: Forcing Russia to Become an Empire,1689,1725,written,ready-unpublished,,,,episodes/ep06.md,6,28,2026-12-29
+EP07,sejarah-rusia,I,Perebutan Mahkota: Rusia setelah Peter Agung,The Struggle for the Crown: Russia after Peter the Great,1725,1762,written,ready-unpublished,,,,episodes/ep07.md,10,22,2026-12-29
+EP08,sejarah-rusia,I,Ekaterina Agung: Pencerahan di Atas Perhambaan,Catherine the Great: Enlightenment above Serfdom,1762,1796,written,ready-unpublished,,,,episodes/ep08.md,10,27,2026-12-29
+EP09,sejarah-rusia,I,Napoleon di Ambang Gerbang Rusia,Napoleon at Russia's Gate,1796,1815,written,ready-unpublished,,,,episodes/ep09.md,15,17,2026-12-29
+EP10,sejarah-rusia,I,Alexander I: Janji Reformasi setelah Napoleon,Alexander I: The Promise of Reform after Napoleon,1815,1825,written,ready-unpublished,,,,episodes/ep10.md,15,20,2026-12-29
