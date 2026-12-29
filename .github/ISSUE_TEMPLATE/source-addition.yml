@@ -1,0 +1,20 @@
+name: Source addition
+description: Add or verify a bibliography source
+labels: [source]
+body:
+  - type: textarea
+    id: metadata
+    attributes:
+      label: Bibliography metadata (authors, title, year, publisher/journal, DOI/URL)
+    validations: {required: true}
+  - type: input
+    id: supports
+    attributes:
+      label: Claim/episode IDs this source supports
+    validations: {required: true}
+  - type: dropdown
+    id: access
+    attributes:
+      label: Your access level (be honest)
+      options: [read in full, read in part, abstract/excerpt/catalog only]
+    validations: {required: true}

@@ -1,0 +1,26 @@
+name: Correction
+description: A row in the archive is wrong — propose a sourced fix
+labels: [correction]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Target row ID (e.g. CLM-EP01-02, CH-0002, BIB-0007)
+    validations: {required: true}
+  - type: textarea
+    id: current
+    attributes: {label: Current value}
+    validations: {required: true}
+  - type: textarea
+    id: proposed
+    attributes: {label: Proposed value}
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes:
+      label: Source (URL/DOI + page or section) — required, no citation = closed
+    validations: {required: true}
+  - type: textarea
+    id: reason
+    attributes: {label: Why the current value is wrong}
+    validations: {required: true}

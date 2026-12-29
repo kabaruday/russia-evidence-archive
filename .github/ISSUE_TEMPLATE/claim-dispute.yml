@@ -1,0 +1,21 @@
+name: Claim dispute
+description: A claim's class, status, or wording is contested
+labels: [dispute]
+body:
+  - type: input
+    id: claim
+    attributes: {label: Claim ID (e.g. CLM-EP01-02)}
+    validations: {required: true}
+  - type: textarea
+    id: position
+    attributes: {label: Alternative position}
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes:
+      label: Supporting source (URL/DOI + page or section) — required
+    validations: {required: true}
+  - type: textarea
+    id: wording
+    attributes: {label: Proposed safe wording}
+    validations: {required: true}
